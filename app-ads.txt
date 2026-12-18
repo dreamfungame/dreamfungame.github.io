@@ -1,3 +1,5 @@
+bigo.sg,h884b2tpea,DIRECT
+chartboost.com, 5b9737b1c61e740dba377324, DIRECT
 adingo.jp, 24837, DIRECT
 adingo.jp, 24839, DIRECT
 pubmatic.com, 158060, RESELLER, 5d62403b186f2ace
